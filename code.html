@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ДАКМК — Державна Агенція з Контролю Молодості Картоплі</title>
+<style>
+  :root{
+    --bg:#fbfbf8; --accent:#7aa47a; --dark:#2b2b2b; --muted:#666;
+    --paper:#fffaf0; --seal:#c75a2a;
+  }
+  body{font-family:Inter, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--dark); margin:0; line-height:1.45}
+  header{background:linear-gradient(90deg, #f9fff2, #f0fff6); padding:28px 18px; display:flex; align-items:center; gap:16px; border-bottom:1px solid #eee}
+  .logo{width:72px; height:72px; border-radius:12px; background:linear-gradient(180deg,#fff,#f0f0f0); display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+  .logo img{width:56px}
+  .title{font-size:20px; font-weight:700}
+  nav{margin-left:auto}
+  nav a{margin-left:12px; text-decoration:none; color:var(--muted); font-weight:600}
+  main{max-width:980px; margin:22px auto; padding:0 18px}
+  .card{background:var(--paper); padding:18px; border-radius:10px; box-shadow:0 6px 18px rgba(30,30,30,0.04); margin-bottom:14px}
+  h1,h2,h3{margin:6px 0}
+  .seal{display:inline-block; padding:8px 12px; background:var(--seal); color:white; border-radius:8px; font-weight:700; box-shadow:0 2px 6px rgba(0,0,0,0.12)}
+  .btn{display:inline-block; padding:8px 12px; background:var(--accent); color:white; text-decoration:none; border-radius:8px; margin-top:8px}
+  .orders li{margin:8px 0}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px}
+  footer{padding:18px; text-align:center; color:var(--muted)}
+  /* Certificate */
+  .certificate{padding:26px; border:8px solid #f2e7d8; border-radius:8px; background:linear-gradient(#fffefb,#fffaf2)}
+  .cert-header{display:flex; justify-content:space-between; align-items:center}
+  .cert-title{font-size:20px; font-weight:800; letter-spacing:0.6px}
+  .cert-body{margin-top:18px}
+  .seal-big{width:92px; height:92px; border-radius:50%; background:var(--seal); color:white; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:18px}
+  /* Quiz */
+  .question{margin:14px 0; padding:12px; border-radius:8px; border:1px dashed #eee}
+  label{display:block; margin:6px 0; cursor:pointer}
+  .muted{color:var(--muted)}
+  /* Meme gallery */
+  .meme-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px}
+  .meme{background:#fff; padding:8px; border-radius:8px; text-align:center}
+  img.placeholder{width:100%; height:110px; object-fit:cover; border-radius:6px; background:#f2f2f2}
+  .small{font-size:13px; color:var(--muted)}
+  .print-btn{background:#c75a2a; color:white; padding:8px 12px; border-radius:8px; text-decoration:none}
+  @media (max-width:640px){ header{flex-direction:column; align-items:flex-start} nav{margin-left:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">
+    <!-- декоративна картоплина -->
+    <svg width="56" height="56" viewBox="0 0 24 24"><path fill="#f6e0b4" d="M12 2c3.9 0 7 3.1 7 7 0 5.2-4.6 10-7 13-2.4-3-7-7.8-7-13 0-3.9 3.1-7 7-7z" /><circle cx="10.5" cy="9" r="0.8" fill="#e8c18a"/></svg>
+  </div>
+  <div>
+    <div class="title">ДАКМК — Державна Агенція з Контролю Молодості Картоплі</div>
+    <div class="muted">Гумористично-офіційний портал про молоду картоплю</div>
+  </div>
+  <nav>
+    <a href="#orders">Накази</a>
+    <a href="#howto">Як вирощувати</a>
+    <a href="#cycle">Цикл</a>
+    <a href="#certificate">Сертифікат</a>
+    <a href="#quiz">Тест</a>
+    <a href="#memes">Меми</a>
+  </nav>
+</header>
+
+<main>
+  <section class="card">
+    <h1>Ласкаво просимо до ДАКМК</h1>
+    <p class="muted">Тут ми серйозно — і дуже жартома — розповідаємо, що таке молода картопля і як вона перетворюється на стару. Подарунок брату? Ідеально.</p>
+    <a class="btn" href="#orders">Почати з наказів</a>
+  </section>
+
+  <section id="orders" class="card">
+    <h2>Накази та постанови (гумор офіційного рівня)</h2>
+    <ol class="orders">
+      <li><strong>Наказ №001/М-Г</strong> — «Про визнання молодої картоплі національним ресурсом радості». Відтепер кожний громадянин має право на одну молоду картоплину для святкового вечора.</li>
+      <li><strong>Наказ №007/Підгріб</strong> — «Про обов'язкове підгортання» — кожна картоплина має бути підгорнута не менше двох разів, якщо господар розгубився — підгорнути ще.</li>
+      <li><strong>Постанова №13/Шкарлупа</strong> — «Про маркування молодої картоплі» — всі викопані до 60-го дня бульби мають право носити стрічку «МОЛОДА» (декоративна).</li>
+      <li><strong>Наказ №21/Нікітський</strong> — «Про заборону класифікувати молоду картоплю як окремий сорт» — виняток: якщо брат все ще вірить — йому видається сертифікат освіти.</li>
+      <li><strong>Постанова №99/Шашлик</strong> — «Про пріоритет молочно-картопляної дієти під час свят» — сімейні збори мають право на молоду картоплю першочергово.</li>
+      <li><strong>Наказ №45/Погода</strong> — «Про аварійне викопування» — у разі «зрадницької» погоди дозволяється викопати будь-яку картоплю з відбитком сапана.</li>
+      <li><strong>Директива №3/Копач</strong> — «Про психологічний супровід» — брату, який дізнався правду про молоду картоплю у 31 рік, рекомендується посмішка та 1 сертифікат.</li>
+      <li><strong>Розпорядження №0/Земля</strong> — «Про земельний кодекс картопляра» — поле повинно бути готове, ґрунт пухкий, а сусідський кіт повинний бути в курсі протоколу.</li>
+    </ol>
+  </section>
+
+  <section id="howto" class="card">
+    <h2>Інструкція з вирощування молодої картоплі (строго по суті, з легким мандатом)</h2>
+    <h3>Підготовка ґрунту</h3>
+    <ul>
+      <li>Рихлити на 15–20 см, додати перегній або компост. Якщо є — підкинути трохи гумору (необов'язково, але корисно).</li>
+      <li>Переконатися, що ґрунт зволожений, але не болотистий — картопля любить душевну рівновагу.</li>
+    </ul>
+    <h3>Посадка</h3>
+    <ul>
+      <li>Глибина: 5–10 см; відстань: ~25–35 см.</li>
+      <li>Пророщені бульби дають швидший старт; але можна посадити і «як вийде» — доля теж має право.</li>
+    </ul>
+    <h3>Догляд</h3>
+    <ul>
+      <li>Підгортати 2–3 рази, поливати помірно, збирання починати з ~50–60 дня (залежить від сорту та погоди).</li>
+      <li>Молода картопля — бульба, викопана до того, як шкірка затверділа. Якщо шкірка тонка і легко чиститься — це молода.</li>
+    </ul>
+    <h3>Збирання</h3>
+    <p class="muted">Технічно: викопав → помив → з'їв. Офіційно: з врученим сертифікатом щастя.</p>
+  </section>
+
+  <section id="cycle" class="card">
+    <h2>Цикл життя картоплі — від дитинства до старості</h2>
+    <div class="grid">
+      <div>
+        <h3>Дитинство (0–30 днів)</h3>
+        <p>Коріння росте, бульби закладаються. Не чіпайте — дайте творитися.</p>
+      </div>
+      <div>
+        <h3>Юність (30–60 днів)</h3>
+        <p>Саме час для «молодої картоплі». Шкірка тонка, смак ніжний.</p>
+      </div>
+      <div>
+        <h3>Зрілість (60–90 днів)</h3>
+        <p>Крохмаль дозріває, шкірка твердішає — і це вже «стара» в певному сенсі.</p>
+      </div>
+      <div>
+        <h3>Старість (90+ днів)</h3>
+        <p>Готова до зберігання, пирогів і солідних блюд — має право на бабусине тепло.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificate" class="card">
+    <h2>Сертифікат Картопляра</h2>
+    <div class="certificate" id="certArea">
+      <div class="cert-header">
+        <div>
+          <div class="muted">ДАКМК — офіційна секція культивування радості</div>
+          <div style="margin-top:8px" class="cert-title">СЕРТИФІКАТ КАРТОПЛЯРА</div>
+        </div>
+        <div class="seal-big">ДАКМК</div>
+      </div>
+
+      <div class="cert-body">
+        <p>Цим сертифікатом засвідчується, що</p>
+        <h2 style="margin:2px 0 8px 0">Шаховський <strong>Роман Миколайович</strong></h2>
+        <p>успішно пройшов курс практичного і теоретичного знання про <strong>молоду картоплю</strong>, має право викопувати, чистити, смачно їсти та офіційно жартувати про картоплю в колі рідних.</p>
+        <p class="muted">Надано: ДАКМК · Дата: <span id="certDate"></span></p>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:18px">
+          <div>
+            <div class="muted">Підпис</div>
+            <div style="margin-top:8px; font-weight:800">Іван Рабчевський</div>
+            <div class="small muted">Керівник відділу ДАКМК</div>
+          </div>
+          <div style="text-align:right">
+            <div class="small muted">Печатка від агентства</div>
+            <div style="margin-top:8px" class="seal-big">✔</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:12px">
+      <button class="print-btn" onclick="window.print()">Роздрукувати сертифікат</button>
+    </div>
+  </section>
+
+  <section id="quiz" class="card">
+    <h2>Тест: наскільки ти — картопляр?</h2>
+    <p class="muted">10 запитань. Після завершення отримуєш статус.</p>
+
+    <form id="quizForm">
+      <!-- Questions -->
+      <div id="questionsArea">
+        <!-- JS заповнить питання -->
+      </div>
+
+      <div style="margin-top:12px">
+        <button type="button" class="btn" onclick="submitQuiz()">Показати результат</button>
+        <button type="button" style="margin-left:8px" onclick="resetQuiz()">Скинути</button>
+      </div>
+      <div id="result" style="margin-top:12px"></div>
+    </form>
+  </section>
+
+  <section id="memes" class="card">
+    <h2>Мем-галерея (ідеї + заповнювачі)</h2>
+    <p class="muted">Нижче — готові ідеї мемів (підписи) і місця під зображення. Щоб зробити справжні меми, заміни `src` зображень на свої або завантаж з інтернету.</p>
+
+    <div class="meme-grid">
+      <div class="meme">
+        <img class="placeholder" src="images/meme1.jpg" alt="мем 1 (заміни картинкою)" />
+        <div><strong>Підпис:</strong> «Коли дізнаєшся, що молода — не сорт, а проміжний стан»</div>
+      </div>
+
+      <div class="meme">
+        <img class="placeholder" src="images/meme2.jpg" alt="мем 2" />
+        <div><strong>Підпис:</strong> «Брат у 31: “Це не сорт?!” — Я: “Ні, це етап життя”»</div>
+      </div>
+
+      <div class="meme">
+        <img class="placeholder" src="images/meme3.jpg" alt="мем 3" />
+        <div><strong>Підпис:</strong> «Коли мама каже: “Копай завтра” — погода: “Ні, сьогодні”»</div>
+      </div>
+
+      <div class="meme">
+        <img class="placeholder" src="images/meme4.jpg" alt="мем 4" />
+        <div><strong>Підпис:</strong> «Молода картопля: “Я ще не готова” — Пательня: “Серйозно? Я теж”»</div>
+      </div>
+
+      <div class="meme">
+        <img class="placeholder" src="images/meme5.jpg" alt="мем 5" />
+        <div><strong>Підпис:</strong> «Картопля в 60 днів: “Я — молода!” — у 120 днів: “Я професіонал”»</div>
+      </div>
+
+      <div class="meme">
+        <img class="placeholder" src="images/meme6.jpg" alt="мем 6" />
+        <div><strong>Підпис:</strong> «Коли тато каже: “Постав печиво” — а ти приносиш молоду картоплю»</div>
+      </div>
+    </div>
+
+    <div style="margin-top:12px" class="muted small">
+      Порада: знайди схожі картинки на imgflip.com або knowyourmeme.com, завантаж та перейменуй у папку /images, або встав пряме посилання у `src`.
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Ще ідеї, які можу додати</h3>
+    <ul>
+      <li>Генератор сертифікатів — змінити ім'я на лету.</li>
+      <li>Калькулятор дати збирання для конкретного сорту (введи дату посадки — отримаєш дату викопування).</li>
+      <li>HTML-версія «Наказу для роздруку» з печаткою.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="muted">© ДАКМК — смішно, але корисно. Створено як подарунок.</div>
+</footer>
+
+<script>
+/* ------------- Заповнення дати сертифіката --------------- */
+document.getElementById('certDate').textContent = (new Date()).toLocaleDateString('uk-UA');
+
+/* ------------- Квіз: питання та відповіді --------------- */
+const quizData = [
+  {q:"Що таке молода картопля?", a:["Окремий сорт","Картопля викопана раніше, ніж зазвичай","Блюдо з кетчупом"], correct:1},
+  {q:"Приблизно через скільки днів можна викопувати молоду картоплю?", a:["10–20 днів","50–70 днів","180 днів"], correct:1},
+  {q:"Що означає підгортання?", a:["Покласти картоплю в буряк","Насипати землю біля рослини","Полити її шпателем"], correct:1},
+  {q:"Як відрізнити молоду картоплю від старої?", a:["Молода має тонку шкірку","Молода більша","Стара світиться вночі"], correct:0},
+  {q:"Чи може молода картопля бути будь-якого сорту?", a:["Ні, це окремий сорт","Так, це стан розвитку","Так, але тільки один раз на рік"], correct:1},
+  {q:"Оптимальна глибина посадки бульби?", a:["5–10 см","50–70 см","0.5 см"], correct:0},
+  {q:"Що робити, якщо стоїть сильна посуха?", a:["Не робити нічого","Поливати помірно і проводити мульчування","Викопувати всю ніч"], correct:1},
+  {q:"Коли шкірка починає тверднути — це:", a:["Початок старіння","Початок дитинства","Ознака, що картопля святкує"], correct:0},
+  {q:"Чи потрібен сертифікат, щоб їсти молоду картоплю?", a:["Так, без печатки не їсти","Ні, але сертифікат — завжди приємно","Тільки у вихідні"], correct:1},
+  {q:"Що робить молоду картоплю особливо смачною?", a:["Тонка шкірка і свіжість","Багато спецій під час росту","Співання їй колискових"], correct:0}
+];
+
+function buildQuiz(){
+  const area = document.getElementById('questionsArea');
+  area.innerHTML = "";
+  quizData.forEach((item, idx) => {
+    const div = document.createElement('div');
+    div.className = 'question';
+    div.innerHTML = `<strong>Питання ${idx+1}:</strong> <div style="margin-top:6px">${item.q}</div>`;
+    item.a.forEach((ans, i) => {
+      const id = `q${idx}a${i}`;
+      const input = `<label><input type="radio" name="q${idx}" value="${i}" id="${id}"> ${ans}</label>`;
+      div.innerHTML += input;
+    });
+    area.appendChild(div);
+  });
+}
+buildQuiz();
+
+function submitQuiz(){
+  let score = 0;
+  quizData.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name=q${idx}]:checked`);
+    if(selected && Number(selected.value) === item.correct){ score++; }
+  });
+  const result = document.getElementById('result');
+  let status = "";
+  if(score === 10) status = "Великий Картофельний Майстер — твоє звання: Grand Spud!";
+  else if(score >= 7) status = "Просунутий картопляр — добре знаєш справу.";
+  else if(score >= 4) status = "Учень картопляра — є куди рости.";
+  else status = "Початківець — пора сіяти і читати інструкції.";
+  result.innerHTML = `<div class="card"><strong>Результат: ${score} / ${quizData.length}</strong><div style="margin-top:8px">${status}</div></div>`;
+}
+
+function resetQuiz(){
+  document.getElementById('quizForm').reset();
+  document.getElementById('result').innerHTML = "";
+}
+
+/* Якщо хочеш — можна додати генератор сертифіката на лету (змінити ім'я) */
+/* Місця для покращень: додати завантаження мемів, калькулятор дат збору, експорти в PDF */
+</script>
+</body>
+</html>
